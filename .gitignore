@@ -1,0 +1,19 @@
+# Python-specific junk
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints
+*/.ipynb_checkpoints/*
+
+# Local environment and OS files
+.venv/
+env/
+venv/
+.env
+.DS_Store
+Thumbs.db
+
+# Large data files (optional - if you have huge datasets)
+# data/
